@@ -1,648 +1,651 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <meta name="theme-color" content="#fbf5f2" />
-  <title>هدية ليكي ❤️</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Cairo', sans-serif;
-      -webkit-tap-highlight-color: transparent;
-    }
+  <!DOCTYPE html>
+  <html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbf5f2" />
+    <title>هدية ليكي ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Cairo', sans-serif;
+        -webkit-tap-highlight-color: transparent;
+      }
 
-    html, body {
-      width: 100%;
-      max-width: 100vw;
-      overflow-x: hidden;
-      background: #fbf5f2;
-      color: #4a3538;
-      -webkit-font-smoothing: antialiased;
-    }
+      html, body {
+        width: 100%;
+        max-width: 100vw;
+        overflow-x: hidden;
+        background: #fbf5f2;
+        color: #4a3538;
+        -webkit-font-smoothing: antialiased;
+      }
 
-    body {
-      min-height: 100vh;
-      min-height: 100dvh;
-      padding-bottom: calc(92px + env(safe-area-inset-bottom));
-      user-select: none;
-    }
+      body {
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding-bottom: calc(92px + env(safe-area-inset-bottom));
+        user-select: none;
+      }
 
-    button {
-      touch-action: manipulation;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-    button:active {
-      transform: scale(0.95);
-    }
+      button {
+        touch-action: manipulation;
+        transition: transform 0.15s ease, opacity 0.15s ease;
+      }
+      button:active {
+        transform: scale(0.95);
+      }
 
-    /* 1. شاشة القفل والظرف */
-    #lock-screen {
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 20px 16px calc(85px + env(safe-area-inset-bottom));
-      text-align: center;
-    }
+      /* 1. شاشة القفل والظرف */
+      #lock-screen {
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 20px 16px calc(85px + env(safe-area-inset-bottom));
+        text-align: center;
+      }
 
-    .envelope {
-      width: min(305px, 86vw);
-      height: 185px;
-      background: linear-gradient(135deg, #dcc1a7, #cbb094);
-      border-radius: 16px;
-      position: relative;
-      box-shadow: 0 14px 32px rgba(90, 60, 45, 0.18);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 28px;
-      overflow: hidden;
-    }
+      .envelope {
+        width: min(305px, 86vw);
+        height: 185px;
+        background: linear-gradient(135deg, #dcc1a7, #cbb094);
+        border-radius: 16px;
+        position: relative;
+        box-shadow: 0 14px 32px rgba(90, 60, 45, 0.18);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 28px;
+        overflow: hidden;
+      }
 
-    .envelope::before {
-      content: "";
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 100px;
-      background: linear-gradient(180deg, #e7d1bc, #d3b699);
-      clip-path: polygon(0 0, 100% 0, 50% 100%);
-      z-index: 2;
-    }
+      .envelope::before {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 100px;
+        background: linear-gradient(180deg, #e7d1bc, #d3b699);
+        clip-path: polygon(0 0, 100% 0, 50% 100%);
+        z-index: 2;
+      }
 
-    .envelope-label {
-      position: absolute;
-      top: 14px;
-      background: #fffdf9;
-      padding: 5px 20px;
-      border-radius: 8px;
-      z-index: 3;
-      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
-    }
-    .envelope-label small { display: block; font-size: 9px; letter-spacing: 2px; color: #9c7c7c; }
-    .envelope-label span { font-family: 'Dancing Script', cursive; font-size: 21px; color: #3a2a2a; }
+      .envelope-label {
+        position: absolute;
+        top: 14px;
+        background: #fffdf9;
+        padding: 5px 20px;
+        border-radius: 8px;
+        z-index: 3;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+      }
+      .envelope-label small { display: block; font-size: 9px; letter-spacing: 2px; color: #9c7c7c; }
+      .envelope-label span { font-family: 'Dancing Script', cursive; font-size: 21px; color: #3a2a2a; }
 
-    .wax-seal {
-      width: 52px;
-      height: 52px;
-      background: radial-gradient(circle, #c93b3b, #8e1c1c);
-      border-radius: 50%;
-      z-index: 4;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #ffd7d7;
-      font-size: 21px;
-      box-shadow: 0 4px 12px rgba(142, 28, 28, 0.45);
-      border: 3px solid #a82828;
-      margin-top: 24px;
-    }
+      .wax-seal {
+        width: 52px;
+        height: 52px;
+        background: radial-gradient(circle, #c93b3b, #8e1c1c);
+        border-radius: 50%;
+        z-index: 4;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffd7d7;
+        font-size: 21px;
+        box-shadow: 0 4px 12px rgba(142, 28, 28, 0.45);
+        border: 3px solid #a82828;
+        margin-top: 24px;
+      }
 
-    .lock-title {
-      font-size: 11px;
-      letter-spacing: 2px;
-      color: #9e8285;
-      margin: 8px 0 12px;
-      font-weight: 700;
-    }
+      .lock-title {
+        font-size: 11px;
+        letter-spacing: 2px;
+        color: #9e8285;
+        margin: 8px 0 12px;
+        font-weight: 700;
+      }
 
-    .pass-input {
-      width: min(250px, 80vw);
-      padding: 12px 18px;
-      border-radius: 25px;
-      border: 1.5px solid #ead8d5;
-      background: #fff;
-      text-align: center;
-      font-size: 16px; /* مهم جداً عشان الآيفون ميعملش زووم */
-      color: #4a3538;
-      outline: none;
-      margin-bottom: 14px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
-      user-select: text;
-    }
-    .pass-input:focus {
-      border-color: #c94a5a;
-    }
+      .pass-input {
+        width: min(250px, 80vw);
+        padding: 12px 18px;
+        border-radius: 25px;
+        border: 1.5px solid #ead8d5;
+        background: #fff;
+        text-align: center;
+        font-size: 16px; /* مهم جداً عشان الآيفون ميعملش زووم */
+        color: #4a3538;
+        outline: none;
+        margin-bottom: 14px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        user-select: text;
+      }
+      .pass-input:focus {
+        border-color: #c94a5a;
+      }
 
-    .unlock-btn {
-      background: linear-gradient(135deg, #c94a5a, #a63242);
-      color: #fff;
-      border: none;
-      padding: 12px 36px;
-      border-radius: 25px;
-      font-size: 15px;
-      font-weight: 700;
-      cursor: pointer;
-      box-shadow: 0 6px 18px rgba(166, 50, 66, 0.3);
-    }
+      .unlock-btn {
+        background: linear-gradient(135deg, #c94a5a, #a63242);
+        color: #fff;
+        border: none;
+        padding: 12px 36px;
+        border-radius: 25px;
+        font-size: 15px;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 6px 18px rgba(166, 50, 66, 0.3);
+      }
 
-    .error-msg {
-      color: #c93b3b;
-      font-size: 13px;
-      margin-top: 10px;
-      min-height: 20px;
-      font-weight: 600;
-    }
+      .error-msg {
+        color: #c93b3b;
+        font-size: 13px;
+        margin-top: 10px;
+        min-height: 20px;
+        font-weight: 600;
+      }
 
-    /* 2. شاشة الرسالة */
-    #letter-screen {
-      display: none;
-      min-height: 100vh;
-      min-height: 100dvh;
-      padding: 24px 16px calc(95px + env(safe-area-inset-bottom));
-      background: radial-gradient(circle at top, #fbe4ec, #fbf5f2 65%);
-      align-items: center;
-      justify-content: center;
-    }
+      /* 2. شاشة الرسالة */
+      #letter-screen {
+        display: none;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: 24px 16px calc(95px + env(safe-area-inset-bottom));
+        background: radial-gradient(circle at top, #fbe4ec, #fbf5f2 65%);
+        align-items: center;
+        justify-content: center;
+      }
 
-    .letter-card {
-      background: rgba(255, 255, 255, 0.94);
-      width: 100%;
-      max-width: 390px;
-      border-radius: 24px;
-      padding: 32px 20px;
-      text-align: center;
-      box-shadow: 0 15px 40px rgba(200, 130, 145, 0.18);
-      border: 1px solid #f5dce1;
-    }
+      .letter-card {
+        background: rgba(255, 255, 255, 0.94);
+        width: 100%;
+        max-width: 390px;
+        border-radius: 24px;
+        padding: 32px 20px;
+        text-align: center;
+        box-shadow: 0 15px 40px rgba(200, 130, 145, 0.18);
+        border: 1px solid #f5dce1;
+      }
 
-    .emoji-top {
-      font-size: 36px;
-      margin-bottom: 16px;
-      display: inline-block;
-      animation: bounce 2s infinite;
-    }
+      .emoji-top {
+        font-size: 36px;
+        margin-bottom: 16px;
+        display: inline-block;
+        animation: bounce 2s infinite;
+      }
 
-    .typewriter-text {
-      font-size: clamp(17px, 4.6vw, 19px);
-      line-height: 1.9;
-      color: #3d2c2e;
-      min-height: 150px;
-      margin-bottom: 24px;
-      font-weight: 600;
-      word-wrap: break-word;
-    }
+      .typewriter-text {
+        font-size: clamp(17px, 4.6vw, 19px);
+        line-height: 1.9;
+        color: #3d2c2e;
+        min-height: 150px;
+        margin-bottom: 24px;
+        font-weight: 600;
+        word-wrap: break-word;
+      }
 
-    .next-btn {
-      background: #f3cfd6;
-      color: #6b3b44;
-      border: none;
-      padding: 11px 34px;
-      border-radius: 25px;
-      font-size: 15px;
-      font-weight: 700;
-      cursor: pointer;
-    }
+      .next-btn {
+        background: #f3cfd6;
+        color: #6b3b44;
+        border: none;
+        padding: 11px 34px;
+        border-radius: 25px;
+        font-size: 15px;
+        font-weight: 700;
+        cursor: pointer;
+      }
 
-    /* 3. شاشة الذكريات والعداد */
-    #memories-screen {
-      display: none;
-      width: 100%;
-      max-width: 430px;
-      margin: 0 auto;
-      padding: 16px 14px 30px;
-    }
+      /* 3. شاشة الذكريات والعداد */
+      #memories-screen {
+        display: none;
+        width: 100%;
+        max-width: 430px;
+        margin: 0 auto;
+        padding: 16px 14px 30px;
+      }
 
-    .hero-box {
-      position: relative;
-      border-radius: 22px;
-      overflow: hidden;
-      height: clamp(220px, 62vw, 275px);
-      margin-bottom: 18px;
-      box-shadow: 0 12px 28px rgba(0,0,0,0.12);
-      background: linear-gradient(135deg, #f3cfd6, #e5b8c2);
-    }
-    .hero-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      filter: brightness(0.84);
-      display: block;
-    }
-    .hero-pill {
-      position: absolute;
-      top: 50%; left: 50%;
-      transform: translate(-50%, -50%);
-      background: rgba(255, 255, 255, 0.35);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      padding: 9px 26px;
-      border-radius: 30px;
-      color: #fff;
-      font-weight: 700;
-      font-size: 17px;
-      border: 1px solid rgba(255,255,255,0.55);
-      white-space: nowrap;
-    }
+      .hero-box {
+        position: relative;
+        border-radius: 22px;
+        overflow: hidden;
+        height: clamp(220px, 62vw, 275px);
+        margin-bottom: 18px;
+        box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+        background: linear-gradient(135deg, #f3cfd6, #e5b8c2);
+      }
+      .hero-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(0.84);
+        display: block;
+      }
+      .hero-pill {
+        position: absolute;
+        top: 50%; left: 50%;
+        transform: translate(-50%, -50%);
+        background: rgba(255, 255, 255, 0.35);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        padding: 9px 26px;
+        border-radius: 30px;
+        color: #fff;
+        font-weight: 700;
+        font-size: 17px;
+        border: 1px solid rgba(255,255,255,0.55);
+        white-space: nowrap;
+      }
 
-    .timer-card {
-      background: #fff;
-      border-radius: 22px;
-      padding: 20px 12px;
-      text-align: center;
-      box-shadow: 0 10px 26px rgba(190, 130, 140, 0.14);
-      margin-bottom: 22px;
-    }
-    .timer-card h2 { font-size: 19px; color: #b84a5a; margin-bottom: 6px; }
-    .start-badge {
-      display: inline-block;
-      background: #fdf0f3;
-      color: #a64452;
-      padding: 4px 14px;
-      border-radius: 20px;
-      font-size: 12px;
-      margin-bottom: 14px;
-      font-weight: 700;
-    }
+      .timer-card {
+        background: #fff;
+        border-radius: 22px;
+        padding: 20px 12px;
+        text-align: center;
+        box-shadow: 0 10px 26px rgba(190, 130, 140, 0.14);
+        margin-bottom: 22px;
+      }
+      .timer-card h2 { font-size: 19px; color: #b84a5a; margin-bottom: 6px; }
+      .start-badge {
+        display: inline-block;
+        background: #fdf0f3;
+        color: #a64452;
+        padding: 4px 14px;
+        border-radius: 20px;
+        font-size: 12px;
+        margin-bottom: 14px;
+        font-weight: 700;
+      }
 
-    .timer-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-      margin-bottom: 12px;
-    }
-    .time-box {
-      background: #fdf7f8;
-      border: 1px solid #f4dfe3;
-      border-radius: 14px;
-      padding: 9px 2px;
-    }
-    .time-box span {
-      display: block;
-      font-size: clamp(17px, 5vw, 20px);
-      font-weight: 700;
-      color: #b84a5a;
-      font-variant-numeric: tabular-nums;
-    }
-    .time-box small { font-size: 11px; color: #8c6d71; }
+      .timer-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+        margin-bottom: 12px;
+      }
+      .time-box {
+        background: #fdf7f8;
+        border: 1px solid #f4dfe3;
+        border-radius: 14px;
+        padding: 9px 2px;
+      }
+      .time-box span {
+        display: block;
+        font-size: clamp(17px, 5vw, 20px);
+        font-weight: 700;
+        color: #b84a5a;
+        font-variant-numeric: tabular-nums;
+      }
+      .time-box small { font-size: 11px; color: #8c6d71; }
 
-    .special-date {
-      text-align: center;
-      margin: 20px 0;
-    }
-    .special-date h3 { font-size: 16px; color: #5c3d42; margin-bottom: 8px; }
-    .date-pill {
-      display: inline-block;
-      background: #fff;
-      padding: 6px 16px;
-      border-radius: 20px;
-      font-size: 13px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-      font-weight: 700;
-    }
+      .special-date {
+        text-align: center;
+        margin: 20px 0;
+      }
+      .special-date h3 { font-size: 16px; color: #5c3d42; margin-bottom: 8px; }
+      .date-pill {
+        display: inline-block;
+        background: #fff;
+        padding: 6px 16px;
+        border-radius: 20px;
+        font-size: 13px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        font-weight: 700;
+      }
 
-    .polaroid {
-      background: #fff;
-      padding: 10px 10px 16px;
-      border-radius: 18px;
-      box-shadow: 0 10px 24px rgba(0,0,0,0.07);
-      margin-bottom: 18px;
-      text-align: center;
-    }
-    .polaroid img {
-      width: 100%;
-      height: clamp(240px, 72vw, 330px);
-      object-fit: cover;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #fae3e8, #f2ccd4);
-      margin-bottom: 10px;
-      display: block;
-    }
-    .polaroid p { font-size: 15px; font-weight: 700; color: #52383c; }
+      .polaroid {
+        background: #fff;
+        padding: 10px 10px 16px;
+        border-radius: 18px;
+        box-shadow: 0 10px 24px rgba(0,0,0,0.07);
+        margin-bottom: 18px;
+        text-align: center;
+      }
+      .polaroid img {
+        width: 100%;
+        height: clamp(240px, 72vw, 330px);
+        object-fit: cover;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #fae3e8, #f2ccd4);
+        margin-bottom: 10px;
+        display: block;
+      }
+      .polaroid p { font-size: 15px; font-weight: 700; color: #52383c; }
 
-    .final-card {
-      background: #fff;
-      border-radius: 22px;
-      padding: 26px 18px;
-      text-align: center;
-      box-shadow: 0 12px 28px rgba(190, 130, 140, 0.16);
-      margin-top: 20px;
-    }
-    .final-card p { font-size: 17px; font-weight: 700; margin-bottom: 12px; line-height: 1.7; }
+      .final-card {
+        background: #fff;
+        border-radius: 22px;
+        padding: 26px 18px;
+        text-align: center;
+        box-shadow: 0 12px 28px rgba(190, 130, 140, 0.16);
+        margin-top: 20px;
+      }
+      .final-card p { font-size: 17px; font-weight: 700; margin-bottom: 12px; line-height: 1.7; }
 
-    /* مشغل الأغاني السفلي المظبوط للموبايل */
-    .music-bar {
-      position: fixed;
-      bottom: calc(10px + env(safe-area-inset-bottom));
-      left: 50%;
-      transform: translateX(-50%);
-      width: calc(100% - 24px);
-      max-width: 405px;
-      background: rgba(255, 240, 243, 0.95);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 1px solid #f3cfd6;
-      border-radius: 30px;
-      padding: 8px 14px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      box-shadow: 0 8px 24px rgba(160, 90, 105, 0.2);
-      z-index: 99;
-    }
-    .music-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-    .music-btn {
-      background: #e8b4be;
-      border: none;
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      color: #fff;
-      font-size: 13px;
-      font-weight: bold;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .song-info {
-      font-size: 13px;
-      font-weight: 700;
-      color: #5c3d42;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .track-num { font-size: 11px; color: #9c767c; flex-shrink: 0; }
+      /* مشغل الأغاني السفلي المظبوط للموبايل */
+      .music-bar {
+        position: fixed;
+        bottom: calc(10px + env(safe-area-inset-bottom));
+        left: 50%;
+        transform: translateX(-50%);
+        width: calc(100% - 24px);
+        max-width: 405px;
+        background: rgba(255, 240, 243, 0.95);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid #f3cfd6;
+        border-radius: 30px;
+        padding: 8px 14px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        box-shadow: 0 8px 24px rgba(160, 90, 105, 0.2);
+        z-index: 99;
+      }
+      .music-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+      .music-btn {
+        background: #e8b4be;
+        border: none;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        color: #fff;
+        font-size: 13px;
+        font-weight: bold;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .song-info {
+        font-size: 13px;
+        font-weight: 700;
+        color: #5c3d42;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .track-num { font-size: 11px; color: #9c767c; flex-shrink: 0; }
 
-    /* قلوب طايرة */
-    .heart-float {
-      position: fixed;
-      bottom: -20px;
-      font-size: 16px;
-      animation: floatUp 6s linear forwards;
-      opacity: 0.65;
-      pointer-events: none;
-      z-index: 50;
-    }
-    @keyframes floatUp {
-      0% { transform: translateY(0) scale(0.8); opacity: 0.7; }
-      100% { transform: translateY(-105vh) scale(1.2); opacity: 0; }
-    }
-    @keyframes bounce {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-7px); }
-    }
-  </style>
-</head>
-<body>
+      /* قلوب طايرة */
+      .heart-float {
+        position: fixed;
+        bottom: -20px;
+        font-size: 16px;
+        animation: floatUp 6s linear forwards;
+        opacity: 0.65;
+        pointer-events: none;
+        z-index: 50;
+      }
+      @keyframes floatUp {
+        0% { transform: translateY(0) scale(0.8); opacity: 0.7; }
+        100% { transform: translateY(-105vh) scale(1.2); opacity: 0; }
+      }
+      @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-7px); }
+      }
+    </style>
+  </head>
+  <body>
 
-  <!-- 1. شاشة الظرف والباسورد -->
-  <section id="lock-screen">
-    <div class="envelope">
-      <div class="envelope-label">
-        <small>LOVE</small>
-        <span id="env-title">my everything ❤️</span>
-      </div>
-      <div class="wax-seal">❤️</div>
-    </div>
-    <div>🔒</div>
-    <div class="lock-title">ENTER THE SECRET WORD</div>
-    <input
-      type="text"
-      id="pass-field"
-      class="pass-input"
-      placeholder="• password •"
-      autocomplete="off"
-      autocapitalize="none"
-      enterkeyhint="go"
-    />
-    <button class="unlock-btn" onclick="checkPassword()">💞 Unlock 💞</button>
-    <div id="error-msg" class="error-msg"></div>
-  </section>
-
-  <!-- 2. شاشة الرسالة -->
-  <section id="letter-screen">
-    <div class="letter-card">
-      <div class="emoji-top">😍</div>
-      <div id="typewriter" class="typewriter-text"></div>
-      <button class="next-btn" onclick="openMemories()">next &rarr;</button>
-    </div>
-  </section>
-
-  <!-- 3. شاشة العداد والذكريات -->
-  <section id="memories-screen">
-    <div class="hero-box">
-      <img id="hero-img" alt="us">
-      <div id="hero-text" class="hero-pill">بحبك 💕</div>
-    </div>
-
-    <div class="timer-card">
-      <h2>بدايتنا 💞</h2>
-      <div id="start-label" class="start-badge"></div>
-      <div class="timer-grid">
-        <div class="time-box"><span id="days">0</span><small>يوم</small></div>
-        <div class="time-box"><span id="hours">0</span><small>ساعة</small></div>
-        <div class="time-box"><span id="minutes">0</span><small>دقيقة</small></div>
-        <div class="time-box"><span id="seconds">0</span><small>ثانية</small></div>
-      </div>
-      <small style="color:#a64452;font-weight:600;">❤️ كل ثانية بتعدي وانتِ في قلبي</small>
-    </div>
-
-    <div class="special-date">
-      <h3 id="special-title"></h3>
-      <div id="special-date-pill" class="date-pill"></div>
-    </div>
-
-    <div id="gallery-container"></div>
-
-    <div class="final-card">
-      <div style="font-size:28px;margin-bottom:8px;">💖</div>
-      <div id="final-messages"></div>
-      <button class="next-btn" style="margin-top:12px;" onclick="window.scrollTo({top:0,behavior:'smooth'})">memories ⬆️</button>
-    </div>
-  </section>
-
-  <!-- مشغل الأغاني -->
-  <div class="music-bar">
-    <div class="music-controls">
-      <button class="music-btn" onclick="prevSong()" aria-label="السابق">⏮</button>
-      <button class="music-btn" id="play-btn" onclick="togglePlay()" aria-label="تشغيل">▶</button>
-      <button class="music-btn" onclick="nextSong()" aria-label="التالي">⏭</button>
-    </div>
-    <div class="song-info" id="song-title">😍 وانت معايا</div>
-    <div class="track-num" id="track-num">1/2</div>
-  </div>
-  <audio id="audio-player" playsinline preload="metadata"></audio>
-
-  <script>
-    // ========================================================
-    // 👇 عدّل البيانات اللي هنا بس بين علامات التنصيص "" 👇
-    // ========================================================
-    const CONFIG = {
-      password: "love", // الباسورد اللي هيفتح الهدية
-      envelopeTitle: "my everything ❤️", // الكلام اللي على الظرف
-      letterMessage:" فاضل ١٥ يوم على عيد ميلادك، ومن دلوقتي قلبي سابق الأيام ومستني اليوم ده بفارغ الصبر. عايزك تعرفي إنك من أكتر الحاجات اللي بحمد ربنا عليها في حياتي، وبجد بحس إني محظوظ بيكِ وبوجودك جنبي. مع الوقت بقيتي مش مجرد حد عادي في أيامي، بقيتي أمان وونس وسند، وحاجة أساسية مقدرش أستغنى عنها مهما حصل ومهما كانت الظروف. كل يوم بيعدي وبيقربنا من يومك بيزود جوايا إحساس إن مكملتش حياتي غير بيكِ، ونفسي السنة الجديدة اللي جاية تكون بداية لسنين كتير حلوة بنكملها سوا، إيد في إيد، لحد آخر العمر ومن غير أي فراق.",
-      
-      startDate: "2026-03-13T00:00:00", // تاريخ بدايتكم (سنة-شهر-يوم)
-      startDateText: "💗 سوا من 13-03-2026 💗",
-      
-      specialMomentTitle: "يوم ما قولتلك بحبك ❤️",
-      specialMomentDate: "📅 2026-03-23",
-
-      heroPhoto: "photo1.jpg", // اسم أول صورة في الفولدر
-      heroBadge: "بحبك 💕",
-
-      // قائمة الصور والتعليق اللي تحت كل صورة
-      memories: [
-        { img: "photo2.jpg", caption: "بحبك ❤️" },
-        { img: "photo3.jpg", caption: "ربنا يخليكي ليا 😍" },
-        { img: "photo4.jpg", caption: "كل سنه وانت طيبه ي روحي🎁" },
-        { img: "photo5.jpg", caption: "ربنا يخليكي ليا ويديمك نعمه في حياتي ❤️" }
-      ],
-
-      // الكلام اللي في آخر الصفحة خالص
-      finalLines: [
-        "بحبك اوي ❤️",
-        "ربنا يخليكي ليا",
-        "وعايزين بقا نملاه صور كتير متنسيش 😂"
-      ],
-
-      // أسماء ملفات الأغاني بصيغة mp3 في نفس الفولدر
-      songs: [
-        { title: "😍 وانت معايا", src: "song1.mp3" }
-      ]
-    };
-    // ========================================================
-    // 👆 آخر جزء التعديل — متلمسش حاجة تحت السطر ده 👆
-    // ========================================================
-
-    document.getElementById("env-title").textContent = CONFIG.envelopeTitle;
-    document.getElementById("hero-img").src = CONFIG.heroPhoto;
-    document.getElementById("hero-text").textContent = CONFIG.heroBadge;
-    document.getElementById("start-label").textContent = CONFIG.startDateText;
-    document.getElementById("special-title").textContent = CONFIG.specialMomentTitle;
-    document.getElementById("special-date-pill").textContent = CONFIG.specialMomentDate;
-
-    const gallery = document.getElementById("gallery-container");
-    CONFIG.memories.forEach(item => {
-      gallery.innerHTML += `
-        <div class="polaroid">
-          <img src="${item.img}" alt="memory" loading="lazy" onerror="this.style.height='140px'">
-          <p>${item.caption}</p>
+    <!-- 1. شاشة الظرف والباسورد -->
+    <section id="lock-screen">
+      <div class="envelope">
+        <div class="envelope-label">
+          <small>LOVE</small>
+          <span id="env-title">my everything ❤️</span>
         </div>
-      `;
-    });
+        <div class="wax-seal">❤️</div>
+      </div>
+      <div>🔒</div>
+      <div class="lock-title">ENTER THE SECRET WORD</div>
+      <input
+        type="text"
+        id="pass-field"
+        class="pass-input"
+        placeholder="• password •"
+        autocomplete="off"
+        autocapitalize="none"
+        enterkeyhint="go"
+      />
+      <button class="unlock-btn" onclick="checkPassword()">💞 Unlock 💞</button>
+      <div id="error-msg" class="error-msg"></div>
+    </section>
 
-    const finalBox = document.getElementById("final-messages");
-    CONFIG.finalLines.forEach(line => {
-      finalBox.innerHTML += `<p>${line}</p>`;
-    });
+    <!-- 2. شاشة الرسالة -->
+    <section id="letter-screen">
+      <div class="letter-card">
+        <div class="emoji-top">😍</div>
+        <div id="typewriter" class="typewriter-text"></div>
+        <button class="next-btn" onclick="openMemories()">next &rarr;</button>
+      </div>
+    </section>
 
-    // مشغل الصوت
-    let currentSong = 0;
-    const audio = document.getElementById("audio-player");
+    <!-- 3. شاشة العداد والذكريات -->
+    <section id="memories-screen">
+      <div class="hero-box">
+        <img id="hero-img" alt="us">
+        <div id="hero-text" class="hero-pill">بحبك 💕</div>
+      </div>
 
-    function loadSong(idx) {
-      audio.src = CONFIG.songs[idx].src;
-      document.getElementById("song-title").textContent = CONFIG.songs[idx].title;
-      document.getElementById("track-num").textContent = `${idx + 1}/${CONFIG.songs.length}`;
-    }
-    loadSong(0);
+      <div class="timer-card">
+        <h2>بدايتنا 💞</h2>
+        <div id="start-label" class="start-badge"></div>
+        <div class="timer-grid">
+          <div class="time-box"><span id="days">0</span><small>يوم</small></div>
+          <div class="time-box"><span id="hours">0</span><small>ساعة</small></div>
+          <div class="time-box"><span id="minutes">0</span><small>دقيقة</small></div>
+          <div class="time-box"><span id="seconds">0</span><small>ثانية</small></div>
+        </div>
+        <small style="color:#a64452;font-weight:600;">❤️ كل ثانية بتعدي وانتِ في قلبي</small>
+      </div>
 
-    function togglePlay() {
-      if (audio.paused) {
+      <div class="special-date">
+        <h3 id="special-title"></h3>
+        <div id="special-date-pill" class="date-pill"></div>
+      </div>
+
+      <div id="gallery-container"></div>
+
+      <div class="final-card">
+        <div style="font-size:28px;margin-bottom:8px;">💖</div>
+        <div id="final-messages"></div>
+        <button class="next-btn" style="margin-top:12px;" onclick="window.scrollTo({top:0,behavior:'smooth'})">memories ⬆️</button>
+      </div>
+    </section>
+
+    <!-- مشغل الأغاني -->
+    <div class="music-bar">
+      <div class="music-controls">
+        <button class="music-btn" onclick="prevSong()" aria-label="السابق">⏮</button>
+        <button class="music-btn" id="play-btn" onclick="togglePlay()" aria-label="تشغيل">▶</button>
+        <button class="music-btn" onclick="nextSong()" aria-label="التالي">⏭</button>
+      </div>
+      <div class="song-info" id="song-title">😍 وانت معايا</div>
+      <div class="track-num" id="track-num">1/2</div>
+    </div>
+    <audio id="audio-player" playsinline preload="metadata"></audio>
+
+    <script>
+      // ========================================================
+      // 👇 عدّل البيانات اللي هنا بس بين علامات التنصيص "" 👇
+      // ========================================================
+      const CONFIG = {
+        password: "love", // الباسورد اللي هيفتح الهدية
+        envelopeTitle: "my everything ❤️", // الكلام اللي على الظرف
+        letterMessage:" فاضل ١٥ يوم على عيد ميلادك، ومن دلوقتي قلبي سابق الأيام ومستني اليوم ده بفارغ الصبر. عايزك تعرفي إنك من أكتر الحاجات اللي بحمد ربنا عليها في حياتي، وبجد بحس إني محظوظ بيكِ وبوجودك جنبي. مع الوقت بقيتي مش مجرد حد عادي في أيامي، بقيتي أمان وونس وسند، وحاجة أساسية مقدرش أستغنى عنها مهما حصل ومهما كانت الظروف. كل يوم بيعدي وبيقربنا من يومك بيزود جوايا إحساس إن مكملتش حياتي غير بيكِ، ونفسي السنة الجديدة اللي جاية تكون بداية لسنين كتير حلوة بنكملها سوا، إيد في إيد، لحد آخر العمر ومن غير أي فراق.",
+        
+        startDate: "2026-03-13T00:00:00", // تاريخ بدايتكم (سنة-شهر-يوم)
+        startDateText: "💗 سوا من 13-03-2026 💗",
+        
+        specialMomentTitle: "يوم ما قولتلك بحبك ❤️",
+        specialMomentDate: "📅 2026
+        
+        
+            -03-23",
+
+        heroPhoto: "photo1.jpg", // اسم أول صورة في الفولدر
+        heroBadge: "بحبك 💕",
+
+        // قائمة الصور والتعليق اللي تحت كل صورة
+        memories: [
+          { img: "photo2.jpg", caption: "بحبك ❤️" },
+          { img: "photo3.jpg", caption: "ربنا يخليكي ليا 😍" },
+          { img: "photo4.jpg", caption: "كل سنه وانت طيبه ي روحي🎁" },
+          { img: "photo5.jpg", caption: "ربنا يخليكي ليا ويديمك نعمه في حياتي ❤️" }
+        ],
+
+        // الكلام اللي في آخر الصفحة خالص
+        finalLines: [
+          "بحبك اوي ❤️",
+          "ربنا يخليكي ليا",
+          "وعايزين بقا نملاه صور كتير متنسيش 😂"
+        ],
+
+        // أسماء ملفات الأغاني بصيغة mp3 في نفس الفولدر
+        songs: [
+          { title: "😍 وانت معايا", src: "song1.mp3" }
+        ]
+      };
+      // ========================================================
+      // 👆 آخر جزء التعديل — متلمسش حاجة تحت السطر ده 👆
+      // ========================================================
+
+      document.getElementById("env-title").textContent = CONFIG.envelopeTitle;
+      document.getElementById("hero-img").src = CONFIG.heroPhoto;
+      document.getElementById("hero-text").textContent = CONFIG.heroBadge;
+      document.getElementById("start-label").textContent = CONFIG.startDateText;
+      document.getElementById("special-title").textContent = CONFIG.specialMomentTitle;
+      document.getElementById("special-date-pill").textContent = CONFIG.specialMomentDate;
+
+      const gallery = document.getElementById("gallery-container");
+      CONFIG.memories.forEach(item => {
+        gallery.innerHTML += `
+          <div class="polaroid">
+            <img src="${item.img}" alt="memory" loading="lazy" onerror="this.style.height='140px'">
+            <p>${item.caption}</p>
+          </div>
+        `;
+      });
+
+      const finalBox = document.getElementById("final-messages");
+      CONFIG.finalLines.forEach(line => {
+        finalBox.innerHTML += `<p>${line}</p>`;
+      });
+
+      // مشغل الصوت
+      let currentSong = 0;
+      const audio = document.getElementById("audio-player");
+
+      function loadSong(idx) {
+        audio.src = CONFIG.songs[idx].src;
+        document.getElementById("song-title").textContent = CONFIG.songs[idx].title;
+        document.getElementById("track-num").textContent = `${idx + 1}/${CONFIG.songs.length}`;
+      }
+      loadSong(0);
+
+      function togglePlay() {
+        if (audio.paused) {
+          audio.play().then(() => {
+            document.getElementById("play-btn").textContent = "⏸";
+          }).catch(() => {});
+        } else {
+          audio.pause();
+          document.getElementById("play-btn").textContent = "▶";
+        }
+      }
+
+      function nextSong() {
+        currentSong = (currentSong + 1) % CONFIG.songs.length;
+        loadSong(currentSong);
         audio.play().then(() => {
           document.getElementById("play-btn").textContent = "⏸";
         }).catch(() => {});
-      } else {
-        audio.pause();
-        document.getElementById("play-btn").textContent = "▶";
       }
-    }
 
-    function nextSong() {
-      currentSong = (currentSong + 1) % CONFIG.songs.length;
-      loadSong(currentSong);
-      audio.play().then(() => {
-        document.getElementById("play-btn").textContent = "⏸";
-      }).catch(() => {});
-    }
-
-    function prevSong() {
-      currentSong = (currentSong - 1 + CONFIG.songs.length) % CONFIG.songs.length;
-      loadSong(currentSong);
-      audio.play().then(() => {
-        document.getElementById("play-btn").textContent = "⏸";
-      }).catch(() => {});
-    }
-
-    // تشغيل الأغنية اللي بعدها تلقائياً لما تخلص
-    audio.addEventListener("ended", nextSong);
-
-    // فحص الباسورد
-    function checkPassword() {
-      const input = document.getElementById("pass-field");
-      const val = input.value.trim().toLowerCase();
-      if (val === CONFIG.password.trim().toLowerCase()) {
-        input.blur(); // يقفل كيبورد الموبايل تلقائي
-        document.getElementById("lock-screen").style.display = "none";
-        document.getElementById("letter-screen").style.display = "flex";
+      function prevSong() {
+        currentSong = (currentSong - 1 + CONFIG.songs.length) % CONFIG.songs.length;
+        loadSong(currentSong);
         audio.play().then(() => {
           document.getElementById("play-btn").textContent = "⏸";
         }).catch(() => {});
-        startTypewriter();
-      } else {
-        document.getElementById("error-msg").textContent = "الباسورد غلط.. جربي تاني 😉";
       }
-    }
 
-    document.getElementById("pass-field").addEventListener("keypress", e => {
-      if (e.key === "Enter") checkPassword();
-    });
+      // تشغيل الأغنية اللي بعدها تلقائياً لما تخلص
+      audio.addEventListener("ended", nextSong);
 
-    // تأثير الكتابة
-    function startTypewriter() {
-      let i = 0;
-      const target = document.getElementById("typewriter");
-      target.textContent = "";
-      const interval = setInterval(() => {
-        target.textContent += CONFIG.letterMessage.charAt(i);
-        i++;
-        if (i >= CONFIG.letterMessage.length) clearInterval(interval);
-      }, 45);
-    }
-
-    // الانتقال للذكريات
-    let heartsStarted = false;
-    function openMemories() {
-      document.getElementById("letter-screen").style.display = "none";
-      document.getElementById("memories-screen").style.display = "block";
-      window.scrollTo({ top: 0 });
-      if (!heartsStarted) {
-        heartsStarted = true;
-        setInterval(spawnHeart, 900);
+      // فحص الباسورد
+      function checkPassword() {
+        const input = document.getElementById("pass-field");
+        const val = input.value.trim().toLowerCase();
+        if (val === CONFIG.password.trim().toLowerCase()) {
+          input.blur(); // يقفل كيبورد الموبايل تلقائي
+          document.getElementById("lock-screen").style.display = "none";
+          document.getElementById("letter-screen").style.display = "flex";
+          audio.play().then(() => {
+            document.getElementById("play-btn").textContent = "⏸";
+          }).catch(() => {});
+          startTypewriter();
+        } else {
+          document.getElementById("error-msg").textContent = "الباسورد غلط.. جربي تاني 😉";
+        }
       }
-    }
 
-    // العداد المباشر
-    function updateTimer() {
-      const start = new Date(CONFIG.startDate).getTime();
-      const now = Date.now();
-      const diff = Math.max(0, now - start);
-      document.getElementById("days").textContent = Math.floor(diff / (1000 * 60 * 60 * 24));
-      document.getElementById("hours").textContent = Math.floor((diff / (1000 * 60 * 60)) % 24);
-      document.getElementById("minutes").textContent = Math.floor((diff / (1000 * 60)) % 60);
-      document.getElementById("seconds").textContent = Math.floor((diff / 1000) % 60);
-    }
-    setInterval(updateTimer, 1000);
-    updateTimer();
+      document.getElementById("pass-field").addEventListener("keypress", e => {
+        if (e.key === "Enter") checkPassword();
+      });
 
-    // القلوب الطايرة
-    function spawnHeart() {
-      const h = document.createElement("div");
-      h.className = "heart-float";
-      h.textContent = ["❤️", "💕", "🤎", "💖"][Math.floor(Math.random() * 4)];
-      h.style.left = Math.random() * 92 + "vw";
-      document.body.appendChild(h);
-      setTimeout(() => h.remove(), 6000);
-    }
-  </script>
-</body>
-</html>
+      // تأثير الكتابة
+      function startTypewriter() {
+        let i = 0;
+        const target = document.getElementById("typewriter");
+        target.textContent = "";
+        const interval = setInterval(() => {
+          target.textContent += CONFIG.letterMessage.charAt(i);
+          i++;
+          if (i >= CONFIG.letterMessage.length) clearInterval(interval);
+        }, 45);
+      }
+
+      // الانتقال للذكريات
+      let heartsStarted = false;
+      function openMemories() {
+        document.getElementById("letter-screen").style.display = "none";
+        document.getElementById("memories-screen").style.display = "block";
+        window.scrollTo({ top: 0 });
+        if (!heartsStarted) {
+          heartsStarted = true;
+          setInterval(spawnHeart, 900);
+        }
+      }
+
+      // العداد المباشر
+      function updateTimer() {
+        const start = new Date(CONFIG.startDate).getTime();
+        const now = Date.now();
+        const diff = Math.max(0, now - start);
+        document.getElementById("days").textContent = Math.floor(diff / (1000 * 60 * 60 * 24));
+        document.getElementById("hours").textContent = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        document.getElementById("minutes").textContent = Math.floor((diff / (1000 * 60)) % 60);
+        document.getElementById("seconds").textContent = Math.floor((diff / 1000) % 60);
+      }
+      setInterval(updateTimer, 1000);
+      updateTimer();
+
+      // القلوب الطايرة
+      function spawnHeart() {
+        const h = document.createElement("div");
+        h.className = "heart-float";
+        h.textContent = ["❤️", "💕", "🤎", "💖"][Math.floor(Math.random() * 4)];
+        h.style.left = Math.random() * 92 + "vw";
+        document.body.appendChild(h);
+        setTimeout(() => h.remove(), 6000);
+      }
+    </script>
+  </body>
+  </html>
